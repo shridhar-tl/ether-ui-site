@@ -1,0 +1,5 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{et as t,it as n}from"../index.DGbpETPI.js";import{t as r}from"./Pagination-BEwRz7SY.js";import{t as i}from"./CodeBlock-BGueewEj.js";import{t as a}from"./ComponentDemo-JrkhTVdS.js";import{o,r as s}from"./demo-styles-BodUqm5U.js";var c=e(n(),1),l=t(),u=`import { Pagination } from 'fluxo-ui';
+
+const [page, setPage] = useState(1);
+
+<Pagination page={page} totalPages={20} onPageChange={setPage} />`,d=()=>{let[e,t]=(0,c.useState)(1);return(0,l.jsxs)(l.Fragment,{children:[(0,l.jsx)(a,{title:`Numbered pages`,description:`Pass the current page, the number of pages and a change handler. Pages collapse into ellipses around the current page.`,children:(0,l.jsxs)(`div`,{style:o,children:[(0,l.jsx)(r,{page:e,totalPages:20,onPageChange:t,align:`center`}),(0,l.jsxs)(`div`,{style:s,children:[`Current page: `,e,` of 20`]})]})}),(0,l.jsx)(`div`,{className:`mt-4`,children:(0,l.jsx)(i,{code:u,language:`tsx`})})]})};export{d as default};

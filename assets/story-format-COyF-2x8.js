@@ -1,0 +1,1 @@
+var e=(e,t=2)=>{let n=10**t;return Math.round(e*n)/n},t=(t,n=2)=>String(e(t,n));export{e as n,t};

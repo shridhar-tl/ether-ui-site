@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{it as t}from"../index.DGbpETPI.js";var n=e(t(),1),r=/[^a-zA-Z0-9_-]/g,i=e=>e.replace(r,``),a=e=>{let t=i((0,n.useId)());return e?`${e}-${t}`:t};export{a as t};
