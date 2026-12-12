@@ -1,0 +1,9 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{A as e,nt as t,ot as n}from"../index.BJB-UfOG.js";import{t as r}from"./announcement-Bvn3ToCH.js";import{t as i}from"./send-DrHkB0Oa.js";import{t as a}from"./settings-pq7cfxCy.js";import{t as o}from"./Avatar-DrYWloip.js";import{t as s}from"./Badge-CYw6XrmG.js";import{t as c}from"./CodeBlock-Bn18Xm9H.js";import{t as l}from"./ComponentDemo-DXN6ZPtK.js";n();var u=t(),d=`import { Badge } from 'fluxo-ui';
+
+<Badge count={5} ariaLabel="5 unread notifications">
+    <Button leftIcon={AnnouncementIcon} layout="outlined" ariaLabel="Notifications" />
+</Badge>
+
+<Badge dot color="success" overlap="circular" ariaLabel="Online">
+    <Avatar name="Ava Chen" />
+</Badge>`,f=()=>(0,u.jsxs)(u.Fragment,{children:[(0,u.jsx)(l,{title:`Anchored Badges`,description:`Wrap any element to attach a count, dot or icon to its corner.`,children:(0,u.jsxs)(`div`,{style:{display:`flex`,flexWrap:`wrap`,alignItems:`center`,gap:`2rem`},children:[(0,u.jsx)(s,{count:5,ariaLabel:`5 unread notifications`,children:(0,u.jsx)(e,{leftIcon:r,layout:`outlined`,ariaLabel:`Notifications`})}),(0,u.jsx)(s,{count:128,color:`primary`,ariaLabel:`More than 99 messages`,children:(0,u.jsx)(e,{leftIcon:i,layout:`outlined`,ariaLabel:`Messages`})}),(0,u.jsx)(s,{dot:!0,color:`warning`,ariaLabel:`Updates available`,children:(0,u.jsx)(e,{leftIcon:a,layout:`outlined`,ariaLabel:`Settings`})}),(0,u.jsx)(s,{dot:!0,color:`success`,overlap:`circular`,ariaLabel:`Online`,children:(0,u.jsx)(o,{name:`Ava Chen`})})]})}),(0,u.jsx)(`div`,{className:`mt-4`,children:(0,u.jsx)(c,{code:d,language:`tsx`})})]});export{f as default};

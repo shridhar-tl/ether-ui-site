@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{nt as e,ot as t}from"../index.BJB-UfOG.js";t();var n=e(),r=e=>(0,n.jsx)(`svg`,{xmlns:`http://www.w3.org/2000/svg`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:1.5,...e,children:(0,n.jsx)(`rect`,{x:4,y:4,width:16,height:16,rx:2})});export{r as t};

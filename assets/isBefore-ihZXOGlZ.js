@@ -1,0 +1,1 @@
+import{T as e}from"./format-CX6de-Ok.js";function t(t,n){return+e(t)<+e(n)}export{t};

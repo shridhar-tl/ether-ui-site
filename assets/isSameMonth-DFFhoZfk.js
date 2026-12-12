@@ -1,0 +1,1 @@
+import{v as e}from"./format-CX6de-Ok.js";function t(t,n,r){let[i,a]=e(r?.in,t,n);return i.getFullYear()===a.getFullYear()&&i.getMonth()===a.getMonth()}export{t};

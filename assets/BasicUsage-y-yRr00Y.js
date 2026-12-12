@@ -1,0 +1,3 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{A as e,nt as t,ot as n}from"../index.BJB-UfOG.js";import{t as r}from"./CodeBlock-Bn18Xm9H.js";import{t as i}from"./ComponentDemo-DXN6ZPtK.js";n();var a=t(),o=`import { Button } from 'fluxo-ui';
+
+<Button onClick={() => console.log('Clicked!')}>Click me</Button>`,s=()=>(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(i,{title:`Default Button`,children:(0,a.jsx)(e,{onClick:()=>alert(`Clicked!`),children:`Click me`})}),(0,a.jsx)(`div`,{className:`mt-4`,children:(0,a.jsx)(r,{title:`Basic Example`,code:o})})]});export{s as default};
