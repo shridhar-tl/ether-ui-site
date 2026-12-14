@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{rt as e,st as t}from"../index.BF4D_GjB.js";t();var n=e(),r=e=>(0,n.jsx)(`svg`,{width:`24px`,height:`24px`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:2,strokeLinecap:`round`,strokeLinejoin:`round`,...e,children:(0,n.jsx)(`polyline`,{points:`15,18 9,12 15,6`})});export{r as t};

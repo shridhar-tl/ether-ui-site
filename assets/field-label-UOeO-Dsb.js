@@ -1,0 +1,1 @@
+import{t as e}from"./FieldLabel-Ben-jIlI.js";import{rt as t}from"../index.BF4D_GjB.js";var n=t();function r(t,r){let i=i=>{let{label:a,error:o,hint:s,...c}=i,l=(0,n.jsx)(t,{...c});return a?(0,n.jsx)(e,{label:a,required:c.required,error:o,hint:s,disabled:c.disabled,...r,children:l}):l};return i.displayName=`withFieldLabel(${t.displayName||t.name||`Component`})`,i}export{r as t};
